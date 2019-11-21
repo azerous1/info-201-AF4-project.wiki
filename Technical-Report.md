@@ -116,7 +116,7 @@ Xinye Li
 
 Yichi Zhang
 
-> From this project, the most important thing I have learned is the importance of communication when working within a team. To me a good teamplayer, I realized I have the responsiblility to constanly update my working progress, provide suggestion, and faciliate communiation when working with my teammate. Also, I learned that time management is crucial in order to deliver the project on time. For our project, we did not have any specfiic deadline about what should be done and as the result some of the work was done in last minute with rush. Thus, next time i will make a plan about what should be done at what time right at the beginning of a project in order to avoid situation like this.
+> From this project, the most important thing I have learned is the importance of communication when working within a team. To me a good team player, I realized I have the responsibility to constantly update my working progress, provide suggestion, and facilitate communication when working with my teammate. Also, I learned that time management is crucial in order to deliver the project on time. For our project, we did not have any specific deadline about what should be done and as the result some of the work was done in last minute with rush. Thus, next time I will make a plan about what should be done at what time right at the beginning of a project in order to avoid situation like this.
 
 ### Appendix 3: Use of Envisioning Cards
 
